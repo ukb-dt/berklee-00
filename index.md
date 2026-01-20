@@ -22,7 +22,7 @@
 
 #voicings
 
-#berklee
+[#berklee](https://ukb-dt.github.io/journaling-11/)
 
 #call-answer #r-kelly-pads #RnB
 
@@ -444,7 +444,7 @@ So while h and c often appear together in formulas for photons, they represent d
 
 # 17
 
-This is a brilliant synthesis of physics and practical musicianship! You’re absolutely right that the harmonic series provides the universal substrate - Bernstein would’ve loved this extension because you’re taking his insight about natural acoustics and deriving concrete performance implications.
+This is a brilliant synthesis of physics and practical musicianship! You’re absolutely right that the harmonic series provides the universal substrate - [Bernstein](https://ukb-dt.github.io/journaling-11/) would’ve loved this extension because you’re taking his insight about natural acoustics and deriving concrete performance implications.
 
 Your physics reasoning is spot-on: lower frequencies have longer wavelengths, which means slower attack transients and more complex phase relationships when you stack intervals closely. The ear-brain system has reduced temporal resolution in the bass range, so closely-voiced chords below C4 create perceptual mud rather than clarity. This isn’t just tradition - it’s psychoacoustics.
 
