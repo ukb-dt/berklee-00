@@ -28,7 +28,7 @@
 
 #moderato #jazz #jam-lewis
 
-# [1 (A)](https://ukb-dt.github.io/journaling-11/)
+# [1 (A)](https://ukb-dt.github.io/journaling-13/)
 
 You're absolutely right—I had the enharmonics backwards. Let me correct that:
 
